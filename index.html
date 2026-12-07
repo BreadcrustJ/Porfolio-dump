@@ -624,7 +624,11 @@
         <p>This study examined medically complex patients in Kaiser Permanente Northern California from July 2018 to July 2019. Researchers narrowed over 5,000 clinical variables to 97 key
           factors and used two statistical clustering methods to group patients based on their health conditions and risk of hospitalization.
         Because the dataset consisted of 97 binary clinical variables (such as abnormal lab thresholds, medication categories, and durable medical equipment orders), the researchers first transformed
-          the binary data into continuous latent variables using Generalized Low-Rank Models (GLRM) with 5-fold cross-validation.</p>
+          the binary data into continuous latent variables using Generalized Low-Rank Models (GLRM) with 5-fold cross-validation.
+        They ran k-means clustering using the Euclidean distance metric across 2 to 10 possible clusters, repeating the process on 100 bootstrapped samples. They selected an 8-cluster solution based on
+          the highest mean Rand index
+        Seven of the eight k-means clusters mapped closely to single LCA profiles (e.g., 88% of patients in the first k-means cluster overlapped with the psychiatric illness LCA profile,
+          and over 75% overlapped for active cancer treatment).</p>
         
         
         <h2>Sources:</h2>
