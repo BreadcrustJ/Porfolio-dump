@@ -587,10 +587,23 @@
       <div class="label">COURSE WORK</div>
       <h2>AI Techniques</h2>
       <div class="work-content">
-        <h1>Techinuqe 1:</h1>
-        
-        <p>Insert work here.</p>
+        <h1>Techinuqe 1: MinMax & A*</h1>
+        <h2>The Problem: Extraction</h2>
+        <p>Two players compete on a weighted $N \times M$ grid where tiles carry traversal costs (road = 1, mud = 3, water = 5, wall = ∞).
+          Runner (MAX) moves from $(x_R, y_R)$ to the extraction zone  at minimum total cost, while Saboteur (MIN) takes alternating
+          turns placing impassable barriers on open tiles to force costly detours or trap the Runner. A state tracks the Runner's 
+          coordinates , the updated grid, the remaining block budget, and the active turn (MAX or MIN). Legal actions are adjacent passable steps 
+          on MAX's turn, or blocking an open, non-goal tile on MIN's turn when the budget  is > 0$. The transition model moves the Runner and adds the entered tile's cost, or converts 
+          a chosen tile to ∞ while decrementing $b$ and flipping the turn. The goal test ends play when the Runner reaches the extraction zone, has no valid path left,
+          or hits a turn limit, with path cost equal to the cumulative cost of tiles entered along the route.</p>
+        <h2>Solution</h2>
+        <p>The solver embeds A* inside Alpha-Beta Minimax as both a leaf heuristic and a move-ordering guide. At any game state, A* computes the optimal remaining travel cost  to current tiles, 
+          using an admissible distance heuristic (Manhattan or Octile distance scaled by minimum tile cost), scoring leaves as $-C^*$ for MAX (or $-\infty$ if disconnected).During search, 
+          MAX maximizes over adjacent steps while MIN minimizes over candidate block locations. To curb branching, MIN only considers tiles on or adjacent to the Runner's current A* path,
+          and both players sort candidate actions by immediate A* path cost so Alpha-Beta pruning cuts weak branches early.</p>
       </div>
+
+      
     </section>
 
     <section class="wrap work-section" id="work-machine-learning">
