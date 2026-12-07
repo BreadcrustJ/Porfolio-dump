@@ -609,6 +609,11 @@
           adding them to the training set. The cycle usually starts with labeling a small amount of data, then using this data to learn about said data, whether supervised or unsupervised.  It then applies this insight 
          to the rest of the unlabeled data as part of the Active Learning procedure being used. This is used to fetch the next batch that should be labeled. It then  adds this newly labeled data to the labeled
           dataset. From here, the steps are repeated until the required model performance is met and the maximum allocated labeling budget has been reached.</p>
+        <h1>How it is being used</h1>
+        <p>Because Tesla vehicles generate gigabytes of sensor data per drive, uploading and labeling everything is impractical and very inefficient. Instead, Tesla uses uncertainty sampling. Uncertainty sampling
+          flags unfamiliar edge cases like car-mounted bikes, 
+          and query-by-committee, which flags scenarios where models disagree,  to send only the most valuable training data back to its servers.
+         By combining these two techniques, Tesla can identify the data samples that are most informative for improving the performance of its autonomous driving models.</p>
       </div>
     </section>
 
