@@ -648,7 +648,7 @@
         <h1>Active Learning</h1>
         <p>The basis for the success of most Deep Learning algorithms today is the use of an enormous quantity of good-quality labeled data. However, Data Labeling is a highly laborious process, consuming about
           80% of the time dedicated to a Machine Learning project. It is also very expensive. In particular, tasks that require specific domain knowledge, such as medical imaging, are extremely expensive to annotate.
-        Active learning mitigates this problem by reducing the amount of labeled data your model needs. 
+       As a part of reinforcement learning,  Active learning mitigates this problem by reducing the amount of labeled data your model needs. 
         In a successful Active Learning system, the Machine Learning system can choose the most informative data points through some defined metric, subsequently passing them to a human labeler and progressively
           adding them to the training set. The cycle usually starts with labeling a small amount of data, then using this data to learn about said data, whether supervised or unsupervised.  It then applies this insight 
          to the rest of the unlabeled data as part of the Active Learning procedure being used. This is used to fetch the next batch that should be labeled. It then  adds this newly labeled data to the labeled
@@ -664,7 +664,7 @@
           for this patient population have had limited success to date.
         In in attempt to ultize supervised learning, they plan to To define distinct patient clinical profiles among the most medically complex patients through clinical interpretation
           of analytically derived patient clusters</p>
-        <h2>Unsupervised Learning:K-Means clustering and how it is used</h2>
+        <h2>Unsupervised Learning: K-Means clustering and how it is used</h2>
         <p>This study examined medically complex patients in Kaiser Permanente Northern California from July 2018 to July 2019. Researchers narrowed over 5,000 clinical variables to 97 key
           factors and used two statistical clustering methods to group patients based on their health conditions and risk of hospitalization.
         Because the dataset consisted of 97 binary clinical variables (such as abnormal lab thresholds, medication categories, and durable medical equipment orders), the researchers first transformed
@@ -682,7 +682,7 @@
         <h2>Supervised Learning and how its being used</h2>
         <p>Supervised learning requires pre-training the model on labelled datasets and amalgamating classification.nce these models are trained using labelled training data, they may be able 
           to predict future events. In other words, these algorithms study a training dataset that is already available before formulating a strategy to forecast success rates.
-         The system can anticipate any new information relevant to everyone is knowledge at the time of training after receiving the requisite training (Dridi, Citation2022). Additionally,
+         The system can anticipate any new information relevant to everyone is knowledge at the time of training after receiving the requisite training. Additionally,
           the learning system properly assesses the outcome of the forecast and identifies errors to improve the technique. Supervised learning was trained to forecast information using tagged data.
           Numerous topics, including the popularity of advertisements, classification of spam, face recognition, and object classification, can be addressed using this type of learning. In supervised 
           learning, regression and classification are the two primary subtypes. </p>
@@ -722,12 +722,36 @@
           translated into text-based sequences called SMILES strings for it to be evaluated.  Then, Just like autocomplete predicts the next word in a sentence, the AI looks at the
           partial string of atoms and bonds it has built so far and calculates the probability of which atom or bond should come next to form a stable, drug-like molecule.<p>
 
+          <h1>Case: RAG in costomer service</h1>
+            <h2>How Rag is being used in customer service chatbots</h2>
+            <p>An ai chat bot is being used for customer service.  
+            During live calls or chats, AI acts as a co-pilot for human agents by suggesting answers,
+              surfacing relevant knowledge base articles, and drafting replies for review.
+            AI reads incoming tickets, identifies similar past cases, recommends priority levels and categories,
+              and summarizes long conversation threads for the next human agent.</p>
+        <h2>Rag</h2>
+        <p>Instead of soley relying on pre-trained data, the chatbot uses RAG to prevent hallucinations and outdated information
+        by retrieving knowldege via a semantic search to pull live information form intenal knowlege bases. 
+        RAG combines the retrieved company documents with the customer's original query before passing it to the large language model (LLM),
+          ensuring the generated response is accurate, up-to-date, and personalized.
+        Because RAG dynamically fetches new information directly from updated documents, businesses do not need to retrain their 
+          AI models every time a policy, price, or product changes.</p>
+
             <p><a href="https://www.sciencedirect.com/science/article/pii/S037851732500626X"
    target="_blank"
    rel="noopener noreferrer">
   Jarallah, S. J., Almughem, F. A., Alhumaid, N. K., Fayez, N. AL, Alradwan, I., Alsulami, K. A., Tawfik, E. A., & Alshehri, A. A. (2025). Artificial intelligence revolution in drug discovery: A paradigm shift in pharmaceutical innovation. International Journal of Pharmaceutics, 680, 125789.
 </a>
             </p>
+        
+         <p><a href="https://www.signitysolutions.com/blog/rag-in-customer-support"
+   target="_blank"
+   rel="noopener noreferrer">
+  Jaswal, A. (2025, March 19). RAG in customer support: Enhancing chatbots and virtual assistants. Signitysolutions.Com; Signity Software Solutions Pvt Ltd.
+</a>
+            </p>
+
+        
       </div>
     </section>
 
